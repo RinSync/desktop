@@ -1,0 +1,2 @@
+# desktop
+rinsync desktop client
